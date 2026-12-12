@@ -1,0 +1,6 @@
+{
+  "name": "visual-research",
+  "description": "Research that answers inside the chat, with sources and pictures.",
+  "owner": { "name": "Manthan Dakkhankar" },
+  "plugins": [{ "name": "visual-research", "source": "./" }]
+}
