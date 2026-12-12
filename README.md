@@ -1,6 +1,6 @@
 # visual-research
 
-A Claude plugin for deep, ChatGPT-style research that stays inside the chat.
+A Claude plugin for deep research that stays inside the chat.
 
 **What it does**
 - Asks a quick clarifying question only when needed

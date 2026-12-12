@@ -1,6 +1,6 @@
 ---
 name: visual-research
-description: Use when the user asks to research, look into, compare or explain a topic and wants a deep, ChatGPT-style answer with sources and pictures shown right inside the chat, without opening any window, file or page.
+description: Use when the user asks to research, look into, compare or explain a topic and wants a deep answer with sources and pictures shown right inside the chat, without opening any window, file or page.
 ---
 
 # Visual research
