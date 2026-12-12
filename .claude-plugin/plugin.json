@@ -3,5 +3,8 @@
   "version": "1.0.0",
   "description": "Deep, ChatGPT-style web research that answers right inside the chat: it asks a quick question if needed, plans sub-questions, reads many sources, follows new leads, and returns a clear, skimmable report with inline photos, captions and numbered sources. No extra windows, files or pages, and built to use as few tokens as possible without lowering quality.",
   "author": { "name": "Manthan Dakkhankar" },
+  "homepage": "https://github.com/ManthanDk/visual-research",
+  "repository": "https://github.com/ManthanDk/visual-research",
+  "license": "MIT",
   "keywords": ["research", "deep research", "web search", "images", "report", "sources"]
 }
