@@ -11,8 +11,6 @@ A Claude plugin for deep research that stays inside the chat.
 - Uses as few tokens as possible: short searches, only the pages it needs, a tight report
 
 **Install**
-```
-/plugin install visual-research --marketplace ManthanDk/visual-research
-```
+Add Visual Research from the plugin directory inside Claude.
 
 Made by Manthan Dakkhankar.
