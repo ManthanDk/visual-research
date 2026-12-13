@@ -10,7 +10,4 @@ A Claude plugin for deep research that stays inside the chat.
 - Never opens extra windows, files or pages unless you ask
 - Uses as few tokens as possible: short searches, only the pages it needs, a tight report
 
-**Install**
-Add Visual Research from the plugin directory inside Claude.
-
 Made by Manthan Dakkhankar.

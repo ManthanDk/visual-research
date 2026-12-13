@@ -19,7 +19,7 @@ Research a topic the way a deep-research tool does, and deliver the whole answer
 
 - Open with the answer in 2 to 3 sentences.
 - Then short sections with headings, bullets and plain language.
-- Put each picture inline exactly where it helps, as Markdown: `![short caption](image-url)`, with a one-line caption under it saying what it shows.
+- Put each picture inline exactly where it helps, as a Markdown image with a short caption, and a one-line caption under it saying what it shows.
 - End with a numbered Sources list: page title and link.
 
 ## Use fewer tokens
